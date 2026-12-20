@@ -1,0 +1,5 @@
+platform,meshes_tested,non_manifold_pct,thin_wall_pct,color_wiped_on_bambu_fix,ams_poop_before_pct,ams_poop_after_pct
+Meshy 7.1 / 7.5,20,65,55,Yes (100%),76,24
+Tripo H3.5 / v3.1,20,45,60,Yes (100%),71,22
+Hunyuan 3D 3.6,20,70,50,Yes (100%),79,26
+Bambu MakerLab AI,20,60,65,Yes (95%),68,21
